@@ -8,7 +8,7 @@ set guioptions-=b
 set guioptions-=e
 set nobackup
 set noundofile
-set clipboard=unnamedplus
+set clipboard=
 
 nnoremap n nzzzv
 nnoremap N Nzzzv
@@ -31,4 +31,9 @@ nnoremap <leader><leader> :b#<CR>
 " —— 位置回退
 nnoremap <C-o> <C-o>
 nnoremap <C-i> <C-i>
+
+syntax on
+filetype plugin indent on
+set termguicolors
+
 
